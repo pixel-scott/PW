@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site</title>
+    <style>
+        /* Reseta as margens padrão do navegador */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth; /* Deixa a rolagem suave ao clicar nos links */
+        }
+
+        /* Caixa que fica no topo */
+        header {
+            position: sticky;
+            top: 0;
+            background-color: #363636;
+            padding: 15px 0;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+            z-index: 1000; /* Garante que o menu fique por cima do conteúdo */
+        }
+
+        /* Links de navegação */
+        header a {
+            color: #fff;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        header a:hover {
+            color: #4CAF50;
+        }
+
+        /* Estilização das seções para dar altura à página */
+        section {
+            padding: 100px 20px;
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Cores alternadas para cada seção */
+        #inicio {
+            background-color: #f4f4f4;
+        }
+
+        #funcoes {
+            background-color: #e0e0e0;
+        }
+
+        #endereco {
+            background-color: #d0d0d0;
+        }
+
+        #contato {
+            background-color: #c0c0c0;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            font-size: 32px;
+        }
+
+        p {
+            max-width: 600px;
+            text-align: center;
+            font-size: 18px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho (Caixa que fica no topo) -->
+    <header>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#funcoes">Funções</a>
+            <a href="#endereco">Endereço</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <!-- Seções da Página -->
+    <section id="inicio">
+        <h2>Início</h2>
+        <p>Bem-vindo ao nosso site! Role a página para baixo e veja como o menu continua fixo no topo da tela.</p>
+    </section>
+
+    <section id="funcoes">
+        <h2>Funções</h2>
+        <p>Aqui você detalha as funções do seu produto ou serviço. Oferecemos soluções rápidas, responsivas e modernas para o seu negócio.</p>
+    </section>
+
+    <section id="endereco">
+        <h2>Endereço</h2>
+        <p>Estamos localizados na Avenida Principal, 1000 - Centro. Venha nos fazer uma visita ou entre em contato conosco.</p>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <p>Ficou com alguma dúvida? Envie um e-mail para contato@seusite.com.br ou ligue para (11) 9999-9999.</p>
+    </section>
+
+</body>
+</html>
